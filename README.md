@@ -46,7 +46,7 @@ python basemap/build_assets.py web/assets --radar_ids 38 --rescan
 
 Both datasets are licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (non-commercial use only).
 
-- Bureau of Meteorology, J. S. Soderholm, J. Pudashine and M. Curtis, 2026: AURA - Historical Ground Reflectivity (version 2026). National Computational Infrastructure. https://doi.org/10.25914/7asr-3z48
+- J. S. Soderholm, J. Pudashine and M. Curtis, 2026: AURA - Historical Ground Reflectivity (version 2026). National Computational Infrastructure. https://doi.org/10.25914/7asr-3z48
 - A. Seed, M. Curtis and C. Velasco-Forero, 2022: AURA - Operational Radar Rainfields 3. NCI Australia. https://doi.org/10.25914/DTTK-H476
 
 ## Licence
