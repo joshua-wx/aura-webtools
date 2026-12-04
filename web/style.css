@@ -1,0 +1,89 @@
+/* page layout: a single narrow column around the 512 px radar image */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #222;
+  background: #f4f6f8;
+}
+
+main {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+h1 {
+  font-size: 1.4rem;
+}
+
+/* the UTC reminder is deliberately loud */
+.utc-banner {
+  padding: 8px 12px;
+  border-left: 4px solid #c68600;
+  background: #fff4d6;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+}
+
+form > label {
+  display: grid;
+  gap: 4px;
+}
+
+select,
+input,
+button {
+  font: inherit;
+  padding: 4px 8px;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+#local-window {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* radar image, scaled down on narrow screens without blurring the pixels */
+#screen {
+  display: block;
+  width: 100%;
+  max-width: 512px;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid #999;
+  background: white;
+  image-rendering: pixelated;
+}
+
+#frame-label {
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+#slider {
+  width: 100%;
+  padding: 0;
+}
+
+#download {
+  margin-top: 12px;
+}
+
+footer {
+  margin-top: 24px;
+  font-size: 0.8rem;
+  color: #555;
+}

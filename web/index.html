@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AURA Historical Web Radar Imagery Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>AURA Historical Web Radar Imagery Tool</h1>
+    <p class="utc-banner">All dates and times on this site are <strong>UTC</strong>, not Australian local time.</p>
+
+    <form id="request">
+      <label>Radar
+        <select id="radar" required></select>
+      </label>
+      <label>Date (UTC)
+        <input id="date" type="date" required>
+      </label>
+      <fieldset>
+        <legend>Range</legend>
+        <label><input type="radio" name="range" value="64"> 64 km</label>
+        <label><input type="radio" name="range" value="128" checked> 128 km</label>
+      </fieldset>
+      <div class="buttons">
+        <button id="load" type="submit">Load images</button>
+        <button id="cancel" type="button" hidden>Cancel</button>
+      </div>
+    </form>
+    <p id="local-window"></p>
+    <p id="status" role="status"></p>
+
+    <section id="viewer" hidden>
+      <canvas id="screen" width="512" height="568"></canvas>
+      <p id="frame-label"></p>
+      <input id="slider" type="range" min="0" max="0" value="0" aria-label="Scan time">
+      <div class="buttons">
+        <button id="previous" type="button">Previous</button>
+        <button id="play" type="button">Play</button>
+        <button id="next" type="button">Next</button>
+        <label>Speed
+          <select id="speed">
+            <option value="500">Slow</option>
+            <option value="200" selected>Medium</option>
+            <option value="80">Fast</option>
+          </select>
+        </label>
+      </div>
+      <button id="download" type="button" disabled>Download all images (zip of PNGs)</button>
+    </section>
+
+    <footer>
+      <p>
+        Historical data: Bureau of Meteorology, J. S. Soderholm, J. Pudashine and M. Curtis, 2026:
+        AURA - Historical Ground Reflectivity (version 2026). National Computational Infrastructure,
+        <a href="https://doi.org/10.25914/7asr-3z48">doi:10.25914/7asr-3z48</a>.
+        <a href="https://thredds.nci.org.au/thredds/fileServer/rq0/hist_gndrefl/v2026/rq0-rainfields3-license-cc4-by-nc.pdf">Licence: CC BY-NC 4.0</a>.
+      </p>
+      <p>
+        Operational data: A. Seed, M. Curtis and C. Velasco-Forero, 2022:
+        AURA - Operational Radar Rainfields 3. NCI Australia,
+        <a href="https://doi.org/10.25914/DTTK-H476">doi:10.25914/DTTK-H476</a>.
+        <a href="https://thredds.nci.org.au/thredds/fileServer/rq0/rainfields3/rq0-rainfields3-license-cc4-by-nc.pdf">Licence: CC BY-NC 4.0</a>.
+      </p>
+      <p>Both datasets are for non-commercial use only. Their ground reflectivity grids are rendered here as images and provided without warranty.</p>
+      <p>Maps: SRTM terrain, GSHHG coastline, Natural Earth borders and towns.</p>
+      <p>This is not an official Bureau of Meteorology product.</p>
+    </footer>
+  </main>
+  <!-- browsers block the page's scripts and data when it is opened straight from disk -->
+  <script>
+    if (location.protocol === "file:") {
+      document.getElementById("status").textContent =
+        "This page cannot run when opened as a file. Serve the web folder with: python -m http.server 8000";
+    }
+  </script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

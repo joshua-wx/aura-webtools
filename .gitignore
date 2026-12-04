@@ -1,0 +1,7 @@
+# review images made while styling
+previews/
+
+# python caches and half written files
+__pycache__/
+*.pyc
+*.part

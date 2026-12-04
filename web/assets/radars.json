@@ -1,0 +1,1681 @@
+{
+ "ranges_km": [
+  64,
+  128
+ ],
+ "dbz_levels": [
+  12.0,
+  23.0,
+  28.0,
+  31.0,
+  34.0,
+  37.0,
+  40.0,
+  43.0,
+  46.0,
+  49.0,
+  52.0,
+  55.0,
+  58.0,
+  61.0,
+  64.0
+ ],
+ "dbz_rgb": [
+  [
+   245,
+   245,
+   255
+  ],
+  [
+   180,
+   180,
+   255
+  ],
+  [
+   120,
+   120,
+   255
+  ],
+  [
+   20,
+   20,
+   255
+  ],
+  [
+   0,
+   216,
+   195
+  ],
+  [
+   0,
+   150,
+   144
+  ],
+  [
+   0,
+   102,
+   102
+  ],
+  [
+   255,
+   255,
+   0
+  ],
+  [
+   255,
+   200,
+   0
+  ],
+  [
+   255,
+   150,
+   0
+  ],
+  [
+   255,
+   100,
+   0
+  ],
+  [
+   255,
+   0,
+   0
+  ],
+  [
+   200,
+   0,
+   0
+  ],
+  [
+   120,
+   0,
+   0
+  ],
+  [
+   40,
+   0,
+   0
+  ]
+ ],
+ "glyph": {
+  "first_code": 32,
+  "width": 9,
+  "height": 20
+ },
+ "radars": [
+  {
+   "id": 1,
+   "first_date": "2004-01-21",
+   "sites": [
+    {
+     "key": "1_37.6910S_144.9460E",
+     "lat": -37.691,
+     "lon": 144.946,
+     "name": "Broadmeadows",
+     "timezone": "Australia/Melbourne"
+    },
+    {
+     "key": "1_37.6899S_144.9472E",
+     "lat": -37.6899,
+     "lon": 144.9472,
+     "name": "Broadmeadows",
+     "timezone": "Australia/Melbourne"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "first_date": "1997-01-01",
+   "sites": [
+    {
+     "key": "2_37.8553S_144.7554E",
+     "lat": -37.8553,
+     "lon": 144.7554,
+     "name": "Melbourne",
+     "timezone": "Australia/Melbourne"
+    },
+    {
+     "key": "2_37.8520S_144.7520E",
+     "lat": -37.852,
+     "lon": 144.752,
+     "name": "Melbourne",
+     "timezone": "Australia/Melbourne"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "first_date": "1997-01-01",
+   "sites": [
+    {
+     "key": "3_34.2625S_150.8750E",
+     "lat": -34.2625,
+     "lon": 150.875,
+     "name": "Sydney",
+     "timezone": "Australia/Sydney"
+    },
+    {
+     "key": "3_34.2625S_150.8752E",
+     "lat": -34.2625,
+     "lon": 150.8752,
+     "name": "Sydney",
+     "timezone": "Australia/Sydney"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "first_date": "1999-09-07",
+   "sites": [
+    {
+     "key": "4_32.7300S_152.0250E",
+     "lat": -32.73,
+     "lon": 152.025,
+     "name": "Newcastle",
+     "timezone": "Australia/Sydney"
+    },
+    {
+     "key": "4_32.7298S_152.0254E",
+     "lat": -32.7298,
+     "lon": 152.0254,
+     "name": "Newcastle",
+     "timezone": "Australia/Sydney"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "first_date": "2004-12-07",
+   "sites": [
+    {
+     "key": "5_24.8879S_113.6693E",
+     "lat": -24.8879,
+     "lon": 113.6693,
+     "name": "Carnarvon",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "5_24.8878S_113.6700E",
+     "lat": -24.8878,
+     "lon": 113.67,
+     "name": "Carnarvon",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "first_date": "2003-02-08",
+   "sites": [
+    {
+     "key": "6_28.8046S_114.6973E",
+     "lat": -28.8046,
+     "lon": 114.6973,
+     "name": "Geraldton",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "6_28.8044S_114.6970E",
+     "lat": -28.8044,
+     "lon": 114.697,
+     "name": "Geraldton",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "6_28.8044S_114.6972E",
+     "lat": -28.8044,
+     "lon": 114.6972,
+     "name": "Geraldton",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "first_date": "2010-02-09",
+   "sites": [
+    {
+     "key": "7_15.4530S_128.1190E",
+     "lat": -15.453,
+     "lon": 128.119,
+     "name": "Wyndham",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "7_15.4517S_128.1209E",
+     "lat": -15.4517,
+     "lon": 128.1209,
+     "name": "Wyndham",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "first_date": "1999-11-08",
+   "sites": [
+    {
+     "key": "8_25.9574S_152.5769E",
+     "lat": -25.9574,
+     "lon": 152.5769,
+     "name": "Gympie",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "8_25.9574S_152.5770E",
+     "lat": -25.9574,
+     "lon": 152.577,
+     "name": "Gympie",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "first_date": "2002-10-01",
+   "sites": [
+    {
+     "key": "9_12.2750S_136.8199E",
+     "lat": -12.275,
+     "lon": 136.8199,
+     "name": "Gove",
+     "timezone": "Australia/Darwin"
+    },
+    {
+     "key": "9_12.2750S_136.8200E",
+     "lat": -12.275,
+     "lon": 136.82,
+     "name": "Gove",
+     "timezone": "Australia/Darwin"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "first_date": "2011-11-08",
+   "sites": [
+    {
+     "key": "10_12.4247S_130.8919E",
+     "lat": -12.4247,
+     "lon": 130.8919,
+     "name": "DarwinAP",
+     "timezone": "Australia/Darwin"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "first_date": "2001-01-02",
+   "sites": [
+    {
+     "key": "14_37.7477S_140.7746E",
+     "lat": -37.7477,
+     "lon": 140.7746,
+     "name": "Mt Gambier",
+     "timezone": "Australia/Adelaide"
+    },
+    {
+     "key": "14_37.7477S_140.7750E",
+     "lat": -37.7477,
+     "lon": 140.775,
+     "name": "Mt Gambier",
+     "timezone": "Australia/Adelaide"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "first_date": "2004-11-24",
+   "sites": [
+    {
+     "key": "15_20.6535S_116.6833E",
+     "lat": -20.6535,
+     "lon": 116.6833,
+     "name": "Dampier",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "15_20.6500S_116.6870E",
+     "lat": -20.65,
+     "lon": 116.687,
+     "name": "Dampier",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "first_date": "2004-11-24",
+   "sites": [
+    {
+     "key": "16_20.3719S_118.6317E",
+     "lat": -20.3719,
+     "lon": 118.6317,
+     "name": "Port Hedland",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "16_20.3719S_118.6320E",
+     "lat": -20.3719,
+     "lon": 118.632,
+     "name": "Port Hedland",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "first_date": "2002-09-27",
+   "sites": [
+    {
+     "key": "17_17.9483S_122.2350E",
+     "lat": -17.9483,
+     "lon": 122.235,
+     "name": "Broome",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "17_17.9483S_122.2353E",
+     "lat": -17.9483,
+     "lon": 122.2353,
+     "name": "Broome",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "first_date": "1999-11-05",
+   "sites": [
+    {
+     "key": "18_12.6710S_141.9220E",
+     "lat": -12.671,
+     "lon": 141.922,
+     "name": "Weipa",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "first_date": "1999-11-05",
+   "sites": [
+    {
+     "key": "19_16.8182S_145.6628E",
+     "lat": -16.8182,
+     "lon": 145.6628,
+     "name": "Cairns",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "19_16.8170S_145.6830E",
+     "lat": -16.817,
+     "lon": 145.683,
+     "name": "Cairns",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "first_date": "1998-12-21",
+   "sites": [
+    {
+     "key": "20_19.2500S_146.7670E",
+     "lat": -19.25,
+     "lon": 146.767,
+     "name": "TownsvilleAP",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "first_date": "1998-12-24",
+   "sites": [
+    {
+     "key": "21_19.3435S_146.7808E",
+     "lat": -19.3435,
+     "lon": 146.7808,
+     "name": "Townsville",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "first_date": "1999-10-31",
+   "sites": [
+    {
+     "key": "22_21.1173S_149.2172E",
+     "lat": -21.1173,
+     "lon": 149.2172,
+     "name": "Mackay",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "22_21.1173S_149.2173E",
+     "lat": -21.1173,
+     "lon": 149.2173,
+     "name": "Mackay",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "22_21.1170S_149.2170E",
+     "lat": -21.117,
+     "lon": 149.217,
+     "name": "Mackay",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "first_date": "1998-12-24",
+   "sites": [
+    {
+     "key": "23_23.8550S_151.2626E",
+     "lat": -23.855,
+     "lon": 151.2626,
+     "name": "Gladstone",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "23_23.8550S_151.2630E",
+     "lat": -23.855,
+     "lon": 151.263,
+     "name": "Gladstone",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "first_date": "2004-05-07",
+   "sites": [
+    {
+     "key": "24_19.8860S_148.0750E",
+     "lat": -19.886,
+     "lon": 148.075,
+     "name": "Bowen",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "24_19.8857S_148.0756E",
+     "lat": -19.8857,
+     "lon": 148.0756,
+     "name": "Bowen",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "first_date": "2003-10-28",
+   "sites": [
+    {
+     "key": "25_23.8170S_133.9000E",
+     "lat": -23.817,
+     "lon": 133.9,
+     "name": "Alice Springs",
+     "timezone": "Australia/Darwin"
+    },
+    {
+     "key": "25_23.7950S_133.8889E",
+     "lat": -23.795,
+     "lon": 133.8889,
+     "name": "Alice Springs",
+     "timezone": "Australia/Darwin"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "first_date": "1997-04-30",
+   "sites": [
+    {
+     "key": "26_31.9273S_115.9756E",
+     "lat": -31.9273,
+     "lon": 114.9756,
+     "name": "Perth AP",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "26_31.9273S_115.9756E",
+     "lat": -31.9273,
+     "lon": 115.9756,
+     "name": "Perth AP",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "first_date": "2000-12-11",
+   "sites": [
+    {
+     "key": "27_31.1569S_136.8030E",
+     "lat": -31.1569,
+     "lon": 136.803,
+     "name": "Woomera",
+     "timezone": "Australia/Adelaide"
+    },
+    {
+     "key": "27_31.1558S_136.8044E",
+     "lat": -31.1558,
+     "lon": 136.8044,
+     "name": "Woomera",
+     "timezone": "Australia/Adelaide"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "first_date": "1998-09-23",
+   "sites": [
+    {
+     "key": "28_29.6220S_152.9510E",
+     "lat": -29.622,
+     "lon": 152.951,
+     "name": "Grafton",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "28_29.6206S_152.9633E",
+     "lat": -29.6206,
+     "lon": 152.9633,
+     "name": "Grafton",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "first_date": "2007-10-14",
+   "sites": [
+    {
+     "key": "29_22.1032S_113.9997E",
+     "lat": -22.1032,
+     "lon": 113.9997,
+     "name": "Learmouth",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "29_22.1030S_113.9990E",
+     "lat": -22.103,
+     "lon": 113.999,
+     "name": "Learmouth",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "first_date": "2000-11-20",
+   "sites": [
+    {
+     "key": "30_34.2350S_142.0860E",
+     "lat": -34.235,
+     "lon": 142.086,
+     "name": "Mildura",
+     "timezone": "Australia/Melbourne"
+    },
+    {
+     "key": "30_34.2350S_142.0861E",
+     "lat": -34.235,
+     "lon": 142.0861,
+     "name": "Mildura",
+     "timezone": "Australia/Melbourne"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "first_date": "2002-12-02",
+   "sites": [
+    {
+     "key": "31_34.9418S_117.8160E",
+     "lat": -34.9418,
+     "lon": 117.816,
+     "name": "Albany",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "31_34.9418S_117.8163E",
+     "lat": -34.9418,
+     "lon": 117.8163,
+     "name": "Albany",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "31_34.9418S_117.8164E",
+     "lat": -34.9418,
+     "lon": 117.8164,
+     "name": "Albany",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "first_date": "2001-11-28",
+   "sites": [
+    {
+     "key": "32_33.8303S_121.8917E",
+     "lat": -33.8303,
+     "lon": 121.8917,
+     "name": "Esperence",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "32_33.8300S_121.8920E",
+     "lat": -33.83,
+     "lon": 121.892,
+     "name": "Esperence",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "first_date": "2001-02-08",
+   "sites": [
+    {
+     "key": "33_32.1298S_133.6960E",
+     "lat": -32.1298,
+     "lon": 133.696,
+     "name": "Ceduna",
+     "timezone": "Australia/Adelaide"
+    },
+    {
+     "key": "33_32.1298S_133.6963E",
+     "lat": -32.1298,
+     "lon": 133.6963,
+     "name": "Ceduna",
+     "timezone": "Australia/Adelaide"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "first_date": "2005-08-30",
+   "sites": [
+    {
+     "key": "34_16.8730S_145.7460E",
+     "lat": -16.873,
+     "lon": 145.746,
+     "name": "Cairns AP",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "first_date": "1999-11-16",
+   "sites": [
+    {
+     "key": "36_16.6640S_139.1810E",
+     "lat": -16.664,
+     "lon": 139.181,
+     "name": "Mornington Island",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "36_16.6640S_139.1812E",
+     "lat": -16.664,
+     "lon": 139.1812,
+     "name": "Mornington Island",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "first_date": "1998-06-05",
+   "sites": [
+    {
+     "key": "37_42.8374S_147.5008E",
+     "lat": -42.8374,
+     "lon": 147.5008,
+     "name": "Hobart Airport",
+     "timezone": "Australia/Hobart"
+    },
+    {
+     "key": "37_42.8374S_147.5010E",
+     "lat": -42.8374,
+     "lon": 147.501,
+     "name": "Hobart Airport",
+     "timezone": "Australia/Hobart"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "first_date": "1999-12-09",
+   "sites": [
+    {
+     "key": "38_26.4139S_146.2558E",
+     "lat": -26.4139,
+     "lon": 146.2558,
+     "name": "Charleville",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "38_33.0970S_119.0087E",
+     "lat": -33.097,
+     "lon": 119.0087,
+     "name": "Newdegate",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "38_33.0969S_119.0090E",
+     "lat": -33.0969,
+     "lon": 119.009,
+     "name": "Newdegate",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "38_33.0969S_119.0089E",
+     "lat": -33.0969,
+     "lon": 119.0089,
+     "name": "Newdegate",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "first_date": "2008-03-26",
+   "sites": [
+    {
+     "key": "39_18.2310S_127.6630E",
+     "lat": -18.231,
+     "lon": 127.663,
+     "name": "Halls Creek",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "39_18.2289S_127.6628E",
+     "lat": -18.2289,
+     "lon": 127.6628,
+     "name": "Halls Creek",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "first_date": "2002-11-22",
+   "sites": [
+    {
+     "key": "40_35.6614S_149.5122E",
+     "lat": -35.6614,
+     "lon": 149.5122,
+     "name": "Canberra (Captains Flat)",
+     "timezone": "Australia/Sydney"
+    },
+    {
+     "key": "40_35.6613S_149.5120E",
+     "lat": -35.6613,
+     "lon": 149.512,
+     "name": "Canberra (Captains Flat)",
+     "timezone": "Australia/Sydney"
+    },
+    {
+     "key": "40_35.6613S_149.5122E",
+     "lat": -35.6613,
+     "lon": 149.5122,
+     "name": "Canberra (Captains Flat)",
+     "timezone": "Australia/Sydney"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "first_date": "1998-12-11",
+   "sites": [
+    {
+     "key": "41_16.2874S_149.9646E",
+     "lat": -16.2874,
+     "lon": 149.9646,
+     "name": "Willis Island",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "41_16.2874S_149.9650E",
+     "lat": -16.2874,
+     "lon": 149.965,
+     "name": "Willis Island",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "first_date": "2003-10-15",
+   "sites": [
+    {
+     "key": "42_14.5130S_132.4460E",
+     "lat": -14.513,
+     "lon": 132.446,
+     "name": "Katherine (Tindal)",
+     "timezone": "Australia/Darwin"
+    },
+    {
+     "key": "42_14.5124S_132.4431E",
+     "lat": -14.5124,
+     "lon": 132.4431,
+     "name": "Katherine (Tindal)",
+     "timezone": "Australia/Darwin"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "first_date": "1999-11-04",
+   "sites": [
+    {
+     "key": "43_27.3915S_153.1300E",
+     "lat": -27.3915,
+     "lon": 153.13,
+     "name": "Brisbane Airport",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "first_date": "2003-10-15",
+   "sites": [
+    {
+     "key": "44_25.0332S_128.3017E",
+     "lat": -25.0332,
+     "lon": 128.3017,
+     "name": "Giles",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "44_25.0300S_128.3000E",
+     "lat": -25.03,
+     "lon": 128.3,
+     "name": "Giles",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "first_date": "2003-05-14",
+   "sites": [
+    {
+     "key": "45_31.6792S_128.8950E",
+     "lat": -31.6792,
+     "lon": 128.895,
+     "name": "Eucla",
+     "timezone": "Australia/Eucla"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "first_date": "1997-01-05",
+   "sites": [
+    {
+     "key": "46_35.3300S_138.5000E",
+     "lat": -35.33,
+     "lon": 138.5,
+     "name": "Adelaide (Sellicks Hill)",
+     "timezone": "Australia/Adelaide"
+    },
+    {
+     "key": "46_35.3295S_138.5024E",
+     "lat": -35.3295,
+     "lon": 138.5024,
+     "name": "Adelaide (Sellicks Hill)",
+     "timezone": "Australia/Adelaide"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "first_date": "1998-12-15",
+   "sites": [
+    {
+     "key": "47_23.3830S_150.4670E",
+     "lat": -23.383,
+     "lon": 150.467,
+     "name": "Rockhampton",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "first_date": "2001-09-12",
+   "sites": [
+    {
+     "key": "48_30.7850S_121.4520E",
+     "lat": -30.785,
+     "lon": 121.452,
+     "name": "Kalgoorlie",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "48_30.7843S_121.4549E",
+     "lat": -30.7843,
+     "lon": 121.4549,
+     "name": "Kalgoorlie",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "first_date": "2002-06-25",
+   "sites": [
+    {
+     "key": "49_36.0300S_146.0230E",
+     "lat": -36.03,
+     "lon": 146.023,
+     "name": "Yarrawonga",
+     "timezone": "Australia/Melbourne"
+    },
+    {
+     "key": "49_36.0297S_146.0228E",
+     "lat": -36.0297,
+     "lon": 146.0228,
+     "name": "Yarrawonga",
+     "timezone": "Australia/Melbourne"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "first_date": "1997-01-01",
+   "sites": [
+    {
+     "key": "50_27.6080S_152.5390E",
+     "lat": -27.608,
+     "lon": 152.539,
+     "name": "Brisbane (Marburg)",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "50_27.6063S_152.5401E",
+     "lat": -27.6063,
+     "lon": 152.5401,
+     "name": "Brisbane (Marburg)",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "first_date": "2002-03-26",
+   "sites": [
+    {
+     "key": "51_37.6656S_144.8312E",
+     "lat": -37.6656,
+     "lon": 144.8312,
+     "name": "Melbourne Airport",
+     "timezone": "Australia/Melbourne"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "first_date": "1998-06-05",
+   "sites": [
+    {
+     "key": "52_41.1810S_145.5790E",
+     "lat": -41.181,
+     "lon": 145.579,
+     "name": "N.W. Tasmania (West Takone)",
+     "timezone": "Australia/Hobart"
+    },
+    {
+     "key": "52_41.1791S_145.5800E",
+     "lat": -41.1791,
+     "lon": 145.58,
+     "name": "N.W. Tasmania (West Takone)",
+     "timezone": "Australia/Hobart"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "first_date": "1997-01-07",
+   "sites": [
+    {
+     "key": "53_29.5000S_149.8500E",
+     "lat": -29.5,
+     "lon": 149.85,
+     "name": "Moree",
+     "timezone": "Australia/Sydney"
+    },
+    {
+     "key": "53_29.4903S_149.8462E",
+     "lat": -29.4903,
+     "lon": 149.8462,
+     "name": "Moree",
+     "timezone": "Australia/Sydney"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "first_date": "1999-02-23",
+   "sites": [
+    {
+     "key": "54_34.0148S_151.2260E",
+     "lat": -34.0148,
+     "lon": 151.226,
+     "name": "Sydney (Kurnell)",
+     "timezone": "Australia/Sydney"
+    },
+    {
+     "key": "54_34.0148S_151.2263E",
+     "lat": -34.0148,
+     "lon": 151.2263,
+     "name": "Sydney (Kurnell)",
+     "timezone": "Australia/Sydney"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "first_date": "1997-03-01",
+   "sites": [
+    {
+     "key": "55_35.1670S_147.4670E",
+     "lat": -35.167,
+     "lon": 147.467,
+     "name": "Wagga Wagga",
+     "timezone": "Australia/Sydney"
+    },
+    {
+     "key": "55_35.1582S_147.4563E",
+     "lat": -35.1582,
+     "lon": 147.4563,
+     "name": "Wagga Wagga",
+     "timezone": "Australia/Sydney"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "first_date": "2000-12-18",
+   "sites": [
+    {
+     "key": "56_23.4398S_144.2822E",
+     "lat": -23.4398,
+     "lon": 144.2822,
+     "name": "Longreach",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "56_23.4300S_144.2900E",
+     "lat": -23.43,
+     "lon": 144.29,
+     "name": "Longreach",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "first_date": "1997-03-21",
+   "sites": [
+    {
+     "key": "57_38.1200S_147.1300E",
+     "lat": -38.12,
+     "lon": 147.13,
+     "name": "East Sale",
+     "timezone": "Australia/Melbourne"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "first_date": "2017-02-15",
+   "sites": [
+    {
+     "key": "58_31.7778S_117.9528E",
+     "lat": -31.7778,
+     "lon": 117.9528,
+     "name": "South Doodlakine",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "58_31.7770S_117.9529E",
+     "lat": -31.777,
+     "lon": 117.9529,
+     "name": "South Doodlakine",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "58_31.7770S_117.9530E",
+     "lat": -31.777,
+     "lon": 117.953,
+     "name": "South Doodlakine",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "first_date": "2026-09-03",
+   "sites": [
+    {
+     "key": "62_29.0330S_167.9330E",
+     "lat": -29.033,
+     "lon": 167.933,
+     "name": "Norfolk Island Aero",
+     "timezone": "Pacific/Norfolk"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "first_date": "1997-10-06",
+   "sites": [
+    {
+     "key": "63_12.4570S_130.9250E",
+     "lat": -12.457,
+     "lon": 130.925,
+     "name": "Darwin (Berrimah)",
+     "timezone": "Australia/Darwin"
+    },
+    {
+     "key": "63_12.4559S_130.9265E",
+     "lat": -12.4559,
+     "lon": 130.9265,
+     "name": "Darwin (Berrimah)",
+     "timezone": "Australia/Darwin"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "first_date": "2005-10-27",
+   "sites": [
+    {
+     "key": "64_34.6169S_138.4689E",
+     "lat": -34.6169,
+     "lon": 138.4689,
+     "name": "Adelaide (Buckland Park)",
+     "timezone": "Australia/Adelaide"
+    },
+    {
+     "key": "64_34.6169S_138.4690E",
+     "lat": -34.6169,
+     "lon": 138.469,
+     "name": "Adelaide (Buckland Park)",
+     "timezone": "Australia/Adelaide"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "first_date": "2007-07-10",
+   "sites": [
+    {
+     "key": "65_19.6423S_134.1832E",
+     "lat": -19.6423,
+     "lon": 134.1832,
+     "name": "Tennant Creek",
+     "timezone": "Australia/Darwin"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "first_date": "2006-06-08",
+   "sites": [
+    {
+     "key": "66_27.7178S_153.2400E",
+     "lat": -27.7178,
+     "lon": 153.24,
+     "name": "Brisbane (Mt Stapylton)",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "first_date": "2006-10-06",
+   "sites": [
+    {
+     "key": "67_26.4400S_147.3490E",
+     "lat": -26.44,
+     "lon": 147.349,
+     "name": "Warrego",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "67_26.4400S_147.3492E",
+     "lat": -26.44,
+     "lon": 147.3492,
+     "name": "Warrego",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "first_date": "2008-05-06",
+   "sites": [
+    {
+     "key": "68_37.8876S_147.5755E",
+     "lat": -37.8876,
+     "lon": 147.5755,
+     "name": "Bairnsdale",
+     "timezone": "Australia/Melbourne"
+    },
+    {
+     "key": "68_37.8876S_147.5760E",
+     "lat": -37.8876,
+     "lon": 147.576,
+     "name": "Bairnsdale",
+     "timezone": "Australia/Melbourne"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "first_date": "2010-06-02",
+   "sites": [
+    {
+     "key": "69_31.0242S_150.1919E",
+     "lat": -31.0242,
+     "lon": 150.1919,
+     "name": "Namoi (Blackjack Mountain)",
+     "timezone": "Australia/Sydney"
+    },
+    {
+     "key": "69_31.0240S_150.1910E",
+     "lat": -31.024,
+     "lon": 150.191,
+     "name": "Namoi (Blackjack Mountain)",
+     "timezone": "Australia/Sydney"
+    },
+    {
+     "key": "69_31.0240S_150.1915E",
+     "lat": -31.024,
+     "lon": 150.1915,
+     "name": "Namoi (Blackjack Mountain)",
+     "timezone": "Australia/Sydney"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "first_date": "2010-02-02",
+   "sites": [
+    {
+     "key": "70_32.3917S_115.8669E",
+     "lat": -32.3917,
+     "lon": 115.8669,
+     "name": "Perth (Serpentine)",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "70_32.3917S_115.8670E",
+     "lat": -32.3917,
+     "lon": 115.867,
+     "name": "Perth (Serpentine)",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "first_date": "2009-05-15",
+   "sites": [
+    {
+     "key": "71_33.7008S_151.2090E",
+     "lat": -33.7008,
+     "lon": 151.209,
+     "name": "Sydney (Terrey Hills)",
+     "timezone": "Australia/Sydney"
+    },
+    {
+     "key": "71_33.7008S_151.2094E",
+     "lat": -33.7008,
+     "lon": 151.2094,
+     "name": "Sydney (Terrey Hills)",
+     "timezone": "Australia/Sydney"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "first_date": "2010-03-09",
+   "sites": [
+    {
+     "key": "72_23.5498S_148.2390E",
+     "lat": -23.5498,
+     "lon": 148.239,
+     "name": "Emerald",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "72_23.5498S_148.2392E",
+     "lat": -23.5498,
+     "lon": 148.2392,
+     "name": "Emerald",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "first_date": "2011-08-03",
+   "sites": [
+    {
+     "key": "73_19.4198S_146.5509E",
+     "lat": -19.4198,
+     "lon": 146.5509,
+     "name": "Townsville (Hervey Range)",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "73_19.4196S_146.5510E",
+     "lat": -19.4196,
+     "lon": 146.551,
+     "name": "Townsville (Hervey Range)",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "first_date": "2021-11-30",
+   "sites": [
+    {
+     "key": "74_18.9976S_144.9959E",
+     "lat": -18.9976,
+     "lon": 144.9959,
+     "name": "Greenvale",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "first_date": "2012-09-14",
+   "sites": [
+    {
+     "key": "75_20.7112S_139.5550E",
+     "lat": -20.7112,
+     "lon": 139.555,
+     "name": "Mount Isa",
+     "timezone": "Australia/Brisbane"
+    },
+    {
+     "key": "75_20.7112S_139.5552E",
+     "lat": -20.7112,
+     "lon": 139.5552,
+     "name": "Mount Isa",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "first_date": "2012-03-22",
+   "sites": [
+    {
+     "key": "76_43.1126S_147.8052E",
+     "lat": -43.1126,
+     "lon": 147.8052,
+     "name": "Hobart (Mt Koonya)",
+     "timezone": "Australia/Hobart"
+    },
+    {
+     "key": "76_43.1120S_147.8057E",
+     "lat": -43.112,
+     "lon": 147.8057,
+     "name": "Hobart (Mt Koonya)",
+     "timezone": "Australia/Hobart"
+    },
+    {
+     "key": "76_43.1120S_147.8060E",
+     "lat": -43.112,
+     "lon": 147.806,
+     "name": "Hobart (Mt Koonya)",
+     "timezone": "Australia/Hobart"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "first_date": "2012-11-15",
+   "sites": [
+    {
+     "key": "77_11.6485S_133.3800E",
+     "lat": -11.6485,
+     "lon": 133.38,
+     "name": "Warruwi",
+     "timezone": "Australia/Darwin"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "first_date": "2015-10-12",
+   "sites": [
+    {
+     "key": "78_12.6690S_141.9230E",
+     "lat": -12.669,
+     "lon": 141.923,
+     "name": "Weipa",
+     "timezone": "Australia/Darwin"
+    },
+    {
+     "key": "78_12.6664S_141.9247E",
+     "lat": -12.6664,
+     "lon": 141.9247,
+     "name": "Weipa",
+     "timezone": "Australia/Darwin"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "first_date": "2017-05-10",
+   "sites": [
+    {
+     "key": "79_30.3600S_116.2896E",
+     "lat": -30.36,
+     "lon": 116.2896,
+     "name": "Watheroo",
+     "timezone": "Australia/Perth"
+    },
+    {
+     "key": "79_30.3600S_116.2900E",
+     "lat": -30.36,
+     "lon": 116.29,
+     "name": "Watheroo",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "first_date": "2020-12-01",
+   "sites": [
+    {
+     "key": "93_29.9708S_146.8136E",
+     "lat": -29.9708,
+     "lon": 146.8136,
+     "name": "Brewarrina",
+     "timezone": "Australia/Sydney"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "first_date": "2021-07-30",
+   "sites": [
+    {
+     "key": "94_33.5520S_145.5286E",
+     "lat": -33.552,
+     "lon": 145.5286,
+     "name": "Hillston",
+     "timezone": "Australia/Sydney"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "first_date": "2020-03-30",
+   "sites": [
+    {
+     "key": "95_35.9976S_142.0133E",
+     "lat": -35.9976,
+     "lon": 142.0133,
+     "name": "Rainbow (Wimmera)",
+     "timezone": "Australia/Melbourne"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "first_date": "2022-05-26",
+   "sites": [
+    {
+     "key": "96_32.7444S_148.7081E",
+     "lat": -32.7444,
+     "lon": 148.7081,
+     "name": "Yeoval",
+     "timezone": "Australia/Sydney"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "first_date": "2021-03-15",
+   "sites": [
+    {
+     "key": "97_34.2871S_141.5982E",
+     "lat": -34.2871,
+     "lon": 141.5982,
+     "name": "Mildura",
+     "timezone": "Australia/Melbourne"
+    },
+    {
+     "key": "97_34.2781S_141.5982E",
+     "lat": -34.2781,
+     "lon": 141.5982,
+     "name": "Mildura",
+     "timezone": "Australia/Melbourne"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "first_date": "2022-05-14",
+   "sites": [
+    {
+     "key": "98_25.6962S_149.8982E",
+     "lat": -25.6962,
+     "lon": 149.8982,
+     "name": "Taroom",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "first_date": "2022-11-02",
+   "sites": [
+    {
+     "key": "105_27.3915S_153.1300E",
+     "lat": -27.3915,
+     "lon": 153.13,
+     "name": "Meteopress C-band",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "first_date": "2024-11-06",
+   "sites": [
+    {
+     "key": "106_19.4195S_146.5506E",
+     "lat": -19.4195,
+     "lon": 146.5506,
+     "name": "Townsville",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "first_date": "2022-09-29",
+   "sites": [
+    {
+     "key": "107_20.7518S_143.1414E",
+     "lat": -20.7518,
+     "lon": 143.1414,
+     "name": "Richmond",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "first_date": "2024-04-17",
+   "sites": [
+    {
+     "key": "108_27.2740S_151.9930E",
+     "lat": -27.274,
+     "lon": 151.993,
+     "name": "Toowoomba",
+     "timezone": "Australia/Brisbane"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "first_date": "2024-10-16",
+   "sites": [
+    {
+     "key": "111_20.9924S_116.8758E",
+     "lat": -20.9924,
+     "lon": 116.8758,
+     "name": "Karratha",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "first_date": "2023-07-06",
+   "sites": [
+    {
+     "key": "112_12.2691S_136.8204E",
+     "lat": -12.2691,
+     "lon": 136.8204,
+     "name": "Gove",
+     "timezone": "Australia/Darwin"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "first_date": "2024-04-09",
+   "sites": [
+    {
+     "key": "114_24.8883S_113.6694E",
+     "lat": -24.8883,
+     "lon": 113.6694,
+     "name": "Carnarvon (Gascoyne)",
+     "timezone": "Australia/Perth"
+    }
+   ]
+  }
+ ]
+}
