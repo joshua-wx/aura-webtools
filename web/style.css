@@ -51,6 +51,11 @@ button {
   display: none !important;
 }
 
+#progress {
+  display: block;
+  width: 100%;
+}
+
 #local-window {
   font-size: 0.9rem;
   color: #555;

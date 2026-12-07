@@ -9,7 +9,7 @@
 <body>
   <main>
     <h1>AURA Historical Web Radar Imagery Tool</h1>
-    <p class="utc-banner">All dates and times on this site are <strong>UTC</strong>, not Australian local time.</p>
+    <p class="utc-banner">All dates and times on this site are <strong>UTC</strong>, not an Australian local timezone.</p>
 
     <form id="request">
       <label>Radar
@@ -30,6 +30,7 @@
     </form>
     <p id="local-window"></p>
     <p id="status" role="status"></p>
+    <progress id="progress" max="1" aria-label="Loading progress" hidden></progress>
 
     <section id="viewer" hidden>
       <canvas id="screen" width="512" height="568"></canvas>

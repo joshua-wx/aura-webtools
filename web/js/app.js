@@ -7,6 +7,7 @@ import { MAP_SIZE, formatTime, renderMap } from "./render.js";
 
 const SITE_TOLERANCE_DEG = 0.001; // match between a grid origin and a basemap
 const DATA_DELAY_DAYS = 2; // the operational copy runs 48 hours behind
+const SECONDS_PER_DAY = 86400;
 
 const element = (id) => document.getElementById(id);
 const screen = element("screen");
@@ -153,6 +154,7 @@ async function addFrame(grid, radar, rangeKm) {
     insertIdx = frames.length;
   }
   frames.splice(insertIdx, 0, frame);
+  updateProgress();
 
   element("slider").max = frames.length - 1;
   element("viewer").hidden = false;
@@ -165,6 +167,33 @@ async function addFrame(grid, radar, rangeKm) {
     element("slider").value = frameIdx;
     element("frame-label").textContent =
       `${frames[frameIdx].label}  (${frameIdx + 1} of ${frames.length})`;
+  }
+}
+
+// scans a full day should hold, from the smallest gap between the scans so far
+// (a missing scan only widens a gap); null until two scans have arrived
+function expectedScans() {
+  let smallestGap = Infinity; // s
+  for (let i = 1; i < frames.length; i++) {
+    const gap = frames[i].time - frames[i - 1].time;
+    if (gap > 0) {
+      smallestGap = Math.min(smallestGap, gap);
+    }
+  }
+  if (!Number.isFinite(smallestGap)) {
+    return null;
+  }
+  return Math.max(Math.round(SECONDS_PER_DAY / smallestGap), frames.length);
+}
+
+// fill the bar with the share of expected scans loaded, or animate it while unknown
+function updateProgress() {
+  const bar = element("progress");
+  const expected = expectedScans();
+  if (expected === null) {
+    bar.removeAttribute("value");
+  } else {
+    bar.value = Math.min(frames.length / expected, 0.99); // full only once finished
   }
 }
 
@@ -188,6 +217,8 @@ async function loadDay(event) {
   element("cancel").hidden = false;
   const status = element("status");
   status.textContent = "Contacting NCI…";
+  element("progress").removeAttribute("value"); // animated until the total is known
+  element("progress").hidden = false;
 
   try {
     const result = await streamDay({
@@ -196,16 +227,20 @@ async function loadDay(event) {
       signal: controller.signal,
       onGrid: (grid) => addFrame(grid, radar, rangeKm),
       onProgress: ({ nBytes, source }) => {
+        const expected = expectedScans();
+        const scans = expected === null ? `${frames.length} scans` : `${frames.length} of about ${expected} scans`;
         status.textContent =
-          `Loading from the ${source}: ${frames.length} images, ` +
-          `${(nBytes / 1e6).toFixed(0)} MB downloaded…`;
+          `Loading from the ${source}: ${scans} (${(nBytes / 1e6).toFixed(0)} MB downloaded)…`;
       },
     });
     if (result === null) {
+      element("progress").hidden = true;
       status.textContent = `No data for radar ${radar.id} on ${date} (UTC). Try another date.`;
     } else if (frames.length === 0) {
+      element("progress").hidden = true;
       status.textContent = `The file for ${date} (UTC) held no readable images.`;
     } else {
+      element("progress").value = 1; // finished, whatever the estimate said
       const skipped = result.nBad > 0 ? ` ${result.nBad} unreadable scans were skipped.` : "";
       status.textContent = `Loaded ${frames.length} images from the ${result.source}.${skipped}`;
     }
